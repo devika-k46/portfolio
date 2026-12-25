@@ -1,58 +1,276 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Devika K | Portfolio</title>
+
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: Verdana, Geneva, sans-serif; background: #f3f8f7; color: #16302b; line-height: 1.6; }
-  header, main, footer { max-width: 720px; margin: 0 auto; padding: 24px 20px; }
-  header { border-bottom: 6px solid #0f766e; }
-  h1 { font-family: Georgia, serif; font-size: 2.5rem; color: #0f766e; }
-  h2 { font-family: Georgia, serif; margin-bottom: 8px; }
-  nav a { margin-right: 14px; display: inline-block; }
-  a { color: #0f766e; overflow-wrap: anywhere; }
-  section { padding: 20px 0; border-bottom: 1px solid #c5ddd8; }
-  ul { padding-left: 20px; }
-  footer { font-size: 0.85rem; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f5ef;
+  color: #39352e;
+  line-height: 1.7;
+}
+
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fffdf9;
+  border-bottom: 1px solid #e8dfd2;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 25px;
+  color: #80664a;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: #514638;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #b28a5b;
+}
+
+.hero {
+  max-width: 1100px;
+  margin: auto;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 250px;
+}
+
+.hero-text h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  color: #765b3c;
+  margin: 12px 0;
+}
+
+.hero-text p {
+  color: #71685d;
+  margin-bottom: 20px;
+}
+
+.tag {
+  color: #a17d51;
+  letter-spacing: 2px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #80664a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #604a32;
+}
+
+.profile {
+  width: 260px;
+  height: 310px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 130px 130px 15px 15px;
+  border: 6px solid white;
+  box-shadow: 0 8px 25px #d8cbb9;
+}
+
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 45px 8%;
+}
+
+.section-title {
+  font-family: Georgia, serif;
+  color: #765b3c;
+  font-size: 30px;
+  margin-bottom: 22px;
+}
+
+.card {
+  background: #fffdf9;
+  padding: 25px;
+  border: 1px solid #e9dfd1;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills span {
+  background: #eee5d8;
+  color: #6d5438;
+  padding: 10px 18px;
+  border-radius: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #eae1d5;
+  color: #665745;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav a {
+    margin: 5px;
+    display: inline-block;
+  }
+
+  .hero {
+    text-align: center;
+    justify-content: center;
+    padding-top: 45px;
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  .profile {
+    width: 220px;
+    height: 270px;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-  <h1>Devika K</h1>
-  <p>Web development beginner from Trichy</p>
+  <div class="logo">Devika K.</div>
   <nav>
+    <a href="#home">Home</a>
     <a href="#about">About</a>
+    <a href="#education">Education</a>
     <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
-<main>
-  <section id="about">
-    <h2>About me</h2>
-    <p>I am a student of Bishop Heber College (Autonomous), Trichy. I am learning web development and building my skills through practice.</p>
-  </section>
-  <section id="skills">
-    <h2>Skills</h2>
-    <ul>
-      <li>HTML (basics)</li>
-      <li>CSS (learning)</li>
-    </ul>
-  </section>
-  <section id="projects">
-    <h2>Projects</h2>
-    <h3>My portfolio page</h3>
-    <p>A one-page website made with HTML and CSS that works on phones and laptops.</p>
-  </section>
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:devikadoshi46@gmail.com">devikadoshi46@gmail.com</a></p>
-  </section>
-</main>
+
+<div class="hero" id="home">
+  <div class="hero-text">
+    <div class="tag">WELCOME TO MY PORTFOLIO</div>
+    <h1>Hello, I'm Devika K</h1>
+    <p>B.Sc Computer Science Student</p>
+    <p>Aspiring Railway Officer | Learning and Growing Every Day.</p>
+    <a href="#about" class="btn">Discover More</a>
+  </div>
+
+  <img src="linkedin_photo.jpg"
+       alt="Devika K Profile Photo"
+       class="profile">
+</div>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <p>
+      I am Devika K, a B.Sc Computer Science student.
+      I am interested in learning new technologies,
+      improving my knowledge and developing my skills.
+      I believe in continuous learning and hard work.
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="card">
+    <h3>B.Sc Computer Science</h3>
+    <p>Undergraduate Student</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+  <div class="card">
+    <div class="skills">
+      <span>HTML Basics</span>
+      <span>CSS Learning</span>
+      <span>Java Learning</span>
+      <span>Communication</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">My Project</h2>
+  <div class="card">
+    <h3>Personal Portfolio Website</h3>
+    <p>
+      Created a personal portfolio website using
+      HTML and CSS and published it using GitHub Pages.
+    </p>
+  </div>
+</section>
+
+<section id="goal">
+  <h2 class="section-title">Career Objective</h2>
+  <div class="card">
+    <p>
+      My ambition is to become a Railway Officer.
+      I am working towards my goal through continuous
+      learning, dedication and hard work.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="card">
+    <p>Email:
+      <a href="mailto:devikadoshi46@gmail.com">
+        devikadoshi46@gmail.com
+      </a>
+    </p>
+  </div>
+</section>
+
 <footer>
-  <p>&copy; 2026 Devika K</p>
+  <p>© 2026 Devika K | Personal Portfolio</p>
 </footer>
+
 </body>
 </html>
